@@ -1,6 +1,6 @@
 Checked exceptions are a good idea but [not so good in practice](https://kotlinlang.org/docs/reference/exceptions.html#checked-exceptions). Historically, we have a lot of checked exceptions in Lyo. What we would like to do is to move away from the meaningless checked exceptions towards:
 
-* `Optional` whenever there is a result or not
+* [Optional](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html) whenever there is a result or not
 * Unchecked exception if the issue is not occurring normally
 * Unambiguous and scope-limited checked exceptions were multiple flows can occur (e.g. a GET can always get a 404 or 401).
 
