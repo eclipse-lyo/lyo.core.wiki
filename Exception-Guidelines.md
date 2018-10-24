@@ -6,7 +6,7 @@ Checked exceptions are a good idea but [not so good in practice](https://kotlinl
 
 ## Optional
 
-TBD
+I find the following pattern useful when the result is too hard to check with exceptions: a `Res` class is always returned with a `value` field that is `Optional`. If it's empty, the client goes into the rest of the result and check various params (for us, could be HTTP code or the SHACL report &c). 
 
 ## Unchecked exceptions
 
